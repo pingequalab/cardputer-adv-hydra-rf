@@ -9,6 +9,8 @@
 
 For full hardware specifications and a model comparison, see the [main README](../README.md).
 
+> 📺 **Video walkthrough:** [Ultimate Cardputer ADV Module: PINGEQUA Hydra RF Auto-Switching Setup Guide (Bruce Pins)](https://www.youtube.com/watch?v=e45JZ9Y7GBI) — same procedure as below; just select **433.00 MHz** in Step 6.
+
 ---
 
 ## Who Is This For?

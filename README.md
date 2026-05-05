@@ -78,6 +78,14 @@ Bruce firmware's `brucepins.conf` system is the intended configuration method. T
 
 ## Setup Guide
 
+### Watch the Setup Video
+
+[![PINGEQUA Hydra RF — Auto-Switching Setup Guide on YouTube (Bruce Pins)](https://img.youtube.com/vi/e45JZ9Y7GBI/maxresdefault.jpg)](https://www.youtube.com/watch?v=e45JZ9Y7GBI)
+
+> **[Ultimate Cardputer ADV Module: PINGEQUA Hydra RF Auto-Switching Setup Guide (Bruce Pins)](https://www.youtube.com/watch?v=e45JZ9Y7GBI)** — official walkthrough on the [PINGEQUA YouTube channel](https://www.youtube.com/@PINGEQUA). Covers physical install, `brucepins.conf` editing via WebUI, and CC1101 / nRF24 activation. The procedure is identical for all three regional variants (424 Cap / 824 Pro / 924 Pro) — only the final frequency differs.
+
+---
+
 ### Requirements
 
 - M5Stack Cardputer ADV
