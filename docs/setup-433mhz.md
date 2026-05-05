@@ -94,4 +94,6 @@ See [README.md Troubleshooting](../README.md#troubleshooting) for the complete t
 
 ## Buy
 
-[Hydra RF 424 Cap — PINGEQUA Store](https://www.pingequa.com/products/m5stack-cardputer-adv-2-in-1-rf-module)
+**Official store:** [Hydra RF 424 Cap — PINGEQUA Store](https://www.pingequa.com/products/m5stack-cardputer-adv-2-in-1-rf-module)
+
+**Amazon / AliExpress:** search **`pingequa cardputer`** on your regional Amazon or on AliExpress.

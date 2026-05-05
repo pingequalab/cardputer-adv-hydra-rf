@@ -26,11 +26,11 @@ It is the only dual-band RF expansion purpose-built for the Cardputer ADV platfo
 
 Three hardware variants cover every major Sub-GHz ISM band. Choose the model for your region:
 
-| Model | Sub-GHz Band | Primary Regions | 2.4GHz | Form Factor | Price |
-|---|---|---|---|---|---|
-| **Hydra RF 424 Cap** | 433 MHz | China, Japan, Southeast Asia, EU | nRF24L01 | Cap | [$30.98](https://www.pingequa.com/products/m5stack-cardputer-adv-2-in-1-rf-module) |
-| **Hydra RF 824 Pro** | 868 MHz | EU, UK, Germany, France, Netherlands | nRF24L01 | Pro DevBoard | — |
-| **Hydra RF 924 Pro** | 915 MHz | USA, Canada, Australia, Brazil | nRF24L01 | Pro DevBoard | [$32.98](https://www.pingequa.com/products/m5stack-cardputer-adv-hydra-rf-924-pro) |
+| Model | Sub-GHz Band | Primary Regions | 2.4GHz | Form Factor |
+|---|---|---|---|---|
+| **[Hydra RF 424 Cap](https://www.pingequa.com/products/m5stack-cardputer-adv-2-in-1-rf-module)** | 433 MHz | China, Japan, Southeast Asia, EU | nRF24L01 | Cap |
+| **[Hydra RF 824 Pro](https://www.pingequa.com/products/cardputer-adv-hydra-rf-824-pro-devboard-868mhz-cc1101-2-4g-nrf24-auto-switching-optimized-power-antenna-circuitry-for-enhanced-stability-signal-strength-bruce-firmware-ready)** | 868 MHz | EU, UK, Germany, France, Netherlands | nRF24L01 | Pro DevBoard |
+| **[Hydra RF 924 Pro](https://www.pingequa.com/products/m5stack-cardputer-adv-hydra-rf-924-pro)** | 915 MHz | USA, Canada, Australia, Brazil | nRF24L01 | Pro DevBoard |
 
 **433 MHz** covers the widest range of consumer ISM devices in Asia and Europe (remotes, sensors, automotive key fobs, garage doors).  
 **868 MHz** is the dominant Sub-GHz ISM band in the EU/UK, used in Z-Wave, LoRa, and European smart metering.  
@@ -45,8 +45,8 @@ Three hardware variants cover every major Sub-GHz ISM band. Choose the model for
 | Parameter | Value |
 |---|---|
 | Host Platform | M5Stack Cardputer ADV (exclusive) |
-| Sub-GHz Chip | Texas Instruments CC1101 |
-| 2.4GHz Chip | Nordic nRF24L01 |
+| Sub-GHz Chip | Texas Instruments CC1101 — up to **+10 dBm** TX power |
+| 2.4GHz Chip | Nordic nRF24L01+ with PA + LNA — up to **+20 dBm** TX power |
 | Interface | 18-Pin SPI/GPIO (native Cardputer ADV header) |
 | Voltage Regulator | ME6211 Low-Noise LDO |
 | Power Stability | 100µF Tantalum Capacitor Array |
@@ -268,6 +268,22 @@ This hardware is designed for authorized wireless protocol research, security ed
 
 ---
 
+## Where to Buy
+
+**PINGEQUA Official Store** (recommended — direct from manufacturer, fastest firmware/spec updates)
+
+- [Hydra RF 424 Cap — 433 MHz](https://www.pingequa.com/products/m5stack-cardputer-adv-2-in-1-rf-module)
+- [Hydra RF 824 Pro — 868 MHz](https://www.pingequa.com/products/cardputer-adv-hydra-rf-824-pro-devboard-868mhz-cc1101-2-4g-nrf24-auto-switching-optimized-power-antenna-circuitry-for-enhanced-stability-signal-strength-bruce-firmware-ready)
+- [Hydra RF 924 Pro — 915 MHz](https://www.pingequa.com/products/m5stack-cardputer-adv-hydra-rf-924-pro)
+
+**Amazon** — search **`pingequa cardputer`** to find the Hydra RF series on your regional Amazon site (.com / .co.uk / .de / .co.jp etc.).
+
+**AliExpress** — search **`pingequa cardputer`** to find the Hydra RF series in the official PINGEQUA store.
+
+> Tip: regardless of channel, verify the listing ships the variant for **your region's ISM band** (433 / 868 / 915 MHz) before ordering.
+
+---
+
 ## Related Resources
 
 | Resource | URL |
@@ -277,8 +293,6 @@ This hardware is designed for authorized wireless protocol research, security ed
 | Official Setup Documentation | https://www.pingequa.com/pages/support-m5stack-cardputer-adv-hydra-rf-924-devboard |
 | Bruce Firmware (GitHub) | https://github.com/pr3y/Bruce |
 | PINGEQUA YouTube Channel | https://www.youtube.com/@PINGEQUA |
-| Buy — Hydra RF 424 Cap (433 MHz) | https://www.pingequa.com/products/m5stack-cardputer-adv-2-in-1-rf-module |
-| Buy — Hydra RF 924 Pro (915 MHz) | https://www.pingequa.com/products/m5stack-cardputer-adv-hydra-rf-924-pro |
 
 ---
 
