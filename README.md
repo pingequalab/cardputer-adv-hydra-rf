@@ -107,30 +107,34 @@ Bruce firmware's `brucepins.conf` system is the intended configuration method. T
 
 ---
 
-### Step 2 — One-Click Flash & Config (recommended)
+### Step 2 — One-Click Flash & Auto-Config (recommended)
 
-We built a web flasher that installs Bruce **and writes the Hydra `brucepins.conf` for you** in a single click — no manual pin editing.
+Our web flasher installs Bruce **and then automatically writes _and verifies_ the Hydra `brucepins.conf` for you** — no manual pin editing.
 
-1. Remove the SD card and **format it** before flashing.
+1. **Remove the SD card first** — an old config on the card can interfere — and format it before reuse.
 2. In **Chrome or Edge** on a desktop, open the one-click flasher:
 
    ```
    https://flash.pingequa.com/devices/cardputer-bruce
    ```
 
-3. Connect the Cardputer ADV over USB-C, click **Connect**, choose the serial port, then click **Flash**.
-   - The Cardputer ADV uses an ESP32-S3 and enters flash mode automatically — no buttons to hold.
-4. When flashing finishes, reinsert the formatted SD card.
+3. Connect the Cardputer ADV over USB-C, click **Connect**, choose the serial port in the popup, then click **Flash**.
+   - Keep the default version **1.14**. The Cardputer ADV (ESP32-S3) enters flash mode automatically — no buttons to hold.
+4. **Auto-config:** after flashing, the page waits for the device to reboot, then writes and verifies the pin config automatically. You're done when the log shows:
 
-That's it — Bruce 1.14 is installed and the Hydra pin config is in place. Skip to **Step 4**.
+   ```
+   Module config applied and verified
+   ```
 
-> **If the one-click config doesn't apply** (module not detected after flashing), flash once more, or use the manual fallback in Step 3.
+5. Reinsert the SD card. The module is ready — skip to **Step 4**.
+
+> **If auto-config didn't complete:** wait until the device reaches the Bruce main screen, then click **Apply module config** on the flasher page to retry. If the reinserted SD card holds an old `brucepins.conf`, the device may report a config error — delete it or format the card. As a last resort, use the manual fallback in Step 3.
 
 ---
 
-### Step 3 — Manual `brucepins.conf` via WebUI (fallback)
+### Step 3 — Manual `brucepins.conf` via WebUI (last-resort fallback)
 
-Only needed if the one-click config in Step 2 didn't take. All three Hydra RF models use the same GPIO pin assignment — identical regardless of which frequency variant you own.
+Rarely needed — only if the one-click auto-config and the **Apply module config** retry both fail. All three Hydra RF models use the same GPIO pin assignment — identical regardless of which frequency variant you own.
 
 **Access the WebUI:**
 
@@ -214,7 +218,7 @@ The 2.4GHz band is independent from Sub-GHz at both hardware and software levels
 
 | Problem | Cause | Fix |
 |---|---|---|
-| Module not detected after flashing | One-click config didn't apply, or an old `brucepins.conf` remains | Re-run the [one-click flasher](https://flash.pingequa.com/devices/cardputer-bruce); if it persists, format the SD card and reflash, or apply the manual config (Step 3) in **both** SD card and LittleFS |
+| Module not detected after flashing | Auto-config didn't apply, or an old `brucepins.conf` remains | After the device boots, click **Apply module config** on the flasher page; delete/format the SD card if it holds an old `brucepins.conf`; last resort, apply the manual config (Step 3) in **both** SD card and LittleFS |
 | Cardputer reboots unexpectedly (e.g. on RF Scan) | Bruce **v1.15** firmware bug — not a hardware fault | Flash the stable **Bruce 1.14** via the [one-click flasher](https://flash.pingequa.com/devices/cardputer-bruce) |
 | No serial port in the flasher | Charge-only cable or browser unsupported | Use a USB-C **data** cable; flash from **Chrome / Edge** desktop (Safari / Firefox can't) |
 | Module not detected at boot | `brucepins.conf` not updated in both storage locations | Edit config in **both** SD card and LittleFS |
