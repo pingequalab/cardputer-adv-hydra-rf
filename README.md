@@ -89,9 +89,11 @@ Bruce firmware's `brucepins.conf` system is the intended configuration method. T
 ### Requirements
 
 - M5Stack Cardputer ADV
-- [Bruce Firmware](https://github.com/pr3y/Bruce) (latest stable or beta)
-- PC or smartphone (for WebUI access)
+- A desktop with **Chrome or Edge** + a **USB-C data cable** (for the one-click web flasher; Safari / Firefox are not supported)
 - This module + included antennas
+- *(Manual fallback only)* PC or smartphone for WebUI access
+
+> **Firmware note:** We recommend **Bruce 1.14**. Bruce **v1.15 can reboot the Cardputer unexpectedly** (e.g. during RF Scan) — a known firmware bug, not a hardware fault. The one-click flasher below installs the stable 1.14.
 
 ---
 
@@ -105,21 +107,30 @@ Bruce firmware's `brucepins.conf` system is the intended configuration method. T
 
 ---
 
-### Step 2 — Flash Bruce Firmware
+### Step 2 — One-Click Flash & Config (recommended)
 
-Flash the latest version of Bruce firmware to your Cardputer ADV if not already done:
+We built a web flasher that installs Bruce **and writes the Hydra `brucepins.conf` for you** in a single click — no manual pin editing.
 
-```
-https://github.com/pr3y/Bruce
-```
+1. Remove the SD card and **format it** before flashing.
+2. In **Chrome or Edge** on a desktop, open the one-click flasher:
 
-> **Tip:** If you encounter module detection issues after configuration, try the latest **beta release** of Bruce, or perform a full flash erase before reflashing.
+   ```
+   https://flash.pingequa.com/devices/cardputer-bruce
+   ```
+
+3. Connect the Cardputer ADV over USB-C, click **Connect**, choose the serial port, then click **Flash**.
+   - The Cardputer ADV uses an ESP32-S3 and enters flash mode automatically — no buttons to hold.
+4. When flashing finishes, reinsert the formatted SD card.
+
+That's it — Bruce 1.14 is installed and the Hydra pin config is in place. Skip to **Step 4**.
+
+> **If the one-click config doesn't apply** (module not detected after flashing), flash once more, or use the manual fallback in Step 3.
 
 ---
 
-### Step 3 — Configure `brucepins.conf` via WebUI
+### Step 3 — Manual `brucepins.conf` via WebUI (fallback)
 
-All three Hydra RF models use the same GPIO pin assignment. This step is identical regardless of which frequency variant you own.
+Only needed if the one-click config in Step 2 didn't take. All three Hydra RF models use the same GPIO pin assignment — identical regardless of which frequency variant you own.
 
 **Access the WebUI:**
 
@@ -203,6 +214,9 @@ The 2.4GHz band is independent from Sub-GHz at both hardware and software levels
 
 | Problem | Cause | Fix |
 |---|---|---|
+| Module not detected after flashing | One-click config didn't apply, or an old `brucepins.conf` remains | Re-run the [one-click flasher](https://flash.pingequa.com/devices/cardputer-bruce); if it persists, format the SD card and reflash, or apply the manual config (Step 3) in **both** SD card and LittleFS |
+| Cardputer reboots unexpectedly (e.g. on RF Scan) | Bruce **v1.15** firmware bug — not a hardware fault | Flash the stable **Bruce 1.14** via the [one-click flasher](https://flash.pingequa.com/devices/cardputer-bruce) |
+| No serial port in the flasher | Charge-only cable or browser unsupported | Use a USB-C **data** cable; flash from **Chrome / Edge** desktop (Safari / Firefox can't) |
 | Module not detected at boot | `brucepins.conf` not updated in both storage locations | Edit config in **both** SD card and LittleFS |
 | Module detected but no signal | Antenna not attached or loose | Fully tighten both SMA antennas |
 | WebUI not accessible | Device not in WebUI mode | Navigate to Files → WebUI; reconnect to the broadcasted Wi-Fi |
