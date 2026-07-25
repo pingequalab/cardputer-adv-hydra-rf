@@ -91,6 +91,6 @@ See [README.md Troubleshooting](../README.md#troubleshooting) for the complete t
 
 ## Buy
 
-**Official store:** [Hydra RF 924 Pro — PINGEQUA Store](https://www.pingequa.com/products/m5stack-cardputer-adv-hydra-rf-924-pro)
+**Official store:** [Hydra RF 924 Pro — PINGEQUA Store](https://www.pingequa.com/products/m5stack-cardputer-adv-hydra-rf-924-pro?utm_source=github&utm_medium=docs_setup&utm_campaign=hydra-rf)
 
 **Amazon / AliExpress:** search **`pingequa cardputer`** on your regional Amazon or on AliExpress.

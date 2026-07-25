@@ -91,6 +91,6 @@ See [README.md Troubleshooting](../README.md#troubleshooting) for the complete t
 
 ## Buy
 
-**Official store:** [Hydra RF 824 Pro — PINGEQUA Store](https://www.pingequa.com/products/cardputer-adv-hydra-rf-824-pro-devboard-868mhz-cc1101-2-4g-nrf24-auto-switching-optimized-power-antenna-circuitry-for-enhanced-stability-signal-strength-bruce-firmware-ready)
+**Official store:** [Hydra RF 824 Pro — PINGEQUA Store](https://www.pingequa.com/products/cardputer-adv-hydra-rf-824-pro-devboard-868mhz-cc1101-2-4g-nrf24-auto-switching-optimized-power-antenna-circuitry-for-enhanced-stability-signal-strength-bruce-firmware-ready?utm_source=github&utm_medium=docs_setup&utm_campaign=hydra-rf)
 
 **Amazon / AliExpress:** search **`pingequa cardputer`** on your regional Amazon or on AliExpress.
