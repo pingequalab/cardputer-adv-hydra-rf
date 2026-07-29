@@ -93,7 +93,7 @@ Bruce firmware's `brucepins.conf` system is the intended configuration method. T
 - This module + included antennas
 - *(Manual fallback only)* PC or smartphone for WebUI access
 
-> **Firmware note:** We recommend **Bruce 1.14**. Bruce **v1.15 can reboot the Cardputer unexpectedly** (e.g. during RF Scan) — a known firmware bug, not a hardware fault. The one-click flasher below installs the stable 1.14.
+> **Firmware note:** The current upstream stable, **Bruce 1.16** (released 2026-07-24), works with this module and is what the one-click flasher below preselects — keep the default. Historically **v1.15 could reboot the Cardputer unexpectedly** (e.g. during RF Scan) — a firmware bug, not a hardware fault. If a particular build misbehaves on your unit, flashing an older release is a valid thing to try: every build is a complete image, so you can move between releases with a single flash. Older releases: [github.com/pr3y/Bruce/releases](https://github.com/pr3y/Bruce/releases).
 
 ---
 
@@ -119,7 +119,7 @@ Our web flasher installs Bruce **and then automatically writes _and verifies_ th
    ```
 
 3. Connect the Cardputer ADV over USB-C, click **Connect**, choose the serial port in the popup, then click **Flash**.
-   - Keep the default version **1.14**. The Cardputer ADV (ESP32-S3) enters flash mode automatically — no buttons to hold.
+   - Keep the preselected version — the page always offers the current upstream stable (**1.16** as of 2026-07-24). The Cardputer ADV (ESP32-S3) enters flash mode automatically — no buttons to hold.
 4. **Auto-config:** after flashing, the page waits for the device to reboot, then writes and verifies the pin config automatically. You're done when the log shows:
 
    ```
@@ -219,7 +219,7 @@ The 2.4GHz band is independent from Sub-GHz at both hardware and software levels
 | Problem | Cause | Fix |
 |---|---|---|
 | Module not detected after flashing | Auto-config didn't apply, or an old `brucepins.conf` remains | After the device boots, click **Apply module config** on the flasher page; delete/format the SD card if it holds an old `brucepins.conf`; last resort, apply the manual config (Step 3) in **both** SD card and LittleFS |
-| Cardputer reboots unexpectedly (e.g. on RF Scan) | Bruce **v1.15** firmware bug — not a hardware fault | Flash the stable **Bruce 1.14** via the [one-click flasher](https://flash.pingequa.com/devices/cardputer-bruce) |
+| Cardputer reboots unexpectedly (e.g. on RF Scan) | Known on Bruce **v1.15** — a firmware bug, not a hardware fault | Re-flash via the [one-click flasher](https://flash.pingequa.com/devices/cardputer-bruce), which preselects the current stable. If it persists on the current build, try an older release from [github.com/pr3y/Bruce/releases](https://github.com/pr3y/Bruce/releases) |
 | No serial port in the flasher | Charge-only cable or browser unsupported | Use a USB-C **data** cable; flash from **Chrome / Edge** desktop (Safari / Firefox can't) |
 | Module not detected at boot | `brucepins.conf` not updated in both storage locations | Edit config in **both** SD card and LittleFS |
 | Module detected but no signal | Antenna not attached or loose | Fully tighten both SMA antennas |
@@ -256,7 +256,7 @@ The 2.4GHz band is independent from Sub-GHz at both hardware and software levels
 | Component | Requirement |
 |---|---|
 | Host Device | M5Stack Cardputer ADV **only** |
-| Firmware | Bruce (recommended: latest stable or beta) |
+| Firmware | Bruce — current upstream stable (1.16 as of 2026-07-24); older releases are a valid fallback if a build misbehaves |
 | Interface | 18-Pin SPI/GPIO expansion header |
 | Power Source | Via host device (Cardputer ADV internal battery) |
 
