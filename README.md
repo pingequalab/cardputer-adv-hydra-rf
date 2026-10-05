@@ -4,8 +4,8 @@
 
 [![Bruce Firmware](https://img.shields.io/badge/Firmware-Bruce-blue)](https://github.com/pr3y/Bruce)
 [![Platform](https://img.shields.io/badge/Platform-M5Stack%20Cardputer%20ADV-brightgreen)](https://shop.m5stack.com)
-[![CC1101](https://img.shields.io/badge/Sub--GHz-CC1101-red)](https://www.pingequa.com?utm_source=github&utm_medium=readme&utm_campaign=hydra-rf)
-[![nRF24](https://img.shields.io/badge/2.4GHz-nRF24L01-blue)](https://www.pingequa.com?utm_source=github&utm_medium=readme&utm_campaign=hydra-rf)
+[![CC1101](https://img.shields.io/badge/Sub--GHz-CC1101-red)](https://www.pingequa.com/?utm_source=github&utm_medium=referral&utm_campaign=brand&utm_content=cardputer-adv-hydra-rf-readme)
+[![nRF24](https://img.shields.io/badge/2.4GHz-nRF24L01-blue)](https://www.pingequa.com/?utm_source=github&utm_medium=referral&utm_campaign=brand&utm_content=cardputer-adv-hydra-rf-readme)
 [![License](https://img.shields.io/badge/Docs-Community-lightgrey)](LICENSE)
 
 ![PINGEQUA Hydra RF installed on M5Stack Cardputer ADV with Sub-GHz and 2.4GHz antennas](images/installed-on-cardputer.jpg)
@@ -28,9 +28,9 @@ Three hardware variants cover every major Sub-GHz ISM band. Choose the model for
 
 | Model | Sub-GHz Band | Primary Regions | 2.4GHz | Form Factor |
 |---|---|---|---|---|
-| **[Hydra RF 424 Cap](https://www.pingequa.com/products/m5stack-cardputer-adv-2-in-1-rf-module?utm_source=github&utm_medium=readme&utm_campaign=hydra-rf)** | 433 MHz | China, Japan, Southeast Asia, EU | nRF24L01 | Cap |
-| **[Hydra RF 824 Pro](https://www.pingequa.com/products/cardputer-adv-hydra-rf-824-pro-devboard-868mhz-cc1101-2-4g-nrf24-auto-switching-optimized-power-antenna-circuitry-for-enhanced-stability-signal-strength-bruce-firmware-ready?utm_source=github&utm_medium=readme&utm_campaign=hydra-rf)** | 868 MHz | EU, UK, Germany, France, Netherlands | nRF24L01 | Pro DevBoard |
-| **[Hydra RF 924 Pro](https://www.pingequa.com/products/m5stack-cardputer-adv-hydra-rf-924-pro?utm_source=github&utm_medium=readme&utm_campaign=hydra-rf)** | 915 MHz | USA, Canada, Australia, Brazil | nRF24L01 | Pro DevBoard |
+| **[Hydra RF 424 Cap](https://www.pingequa.com/products/cardputer-adv-hydra-rf-424?utm_source=github&utm_medium=referral&utm_campaign=cp-hydra-424&utm_content=cardputer-adv-hydra-rf-readme)** | 433 MHz | China, Japan, Southeast Asia, EU | nRF24L01 | Cap |
+| **[Hydra RF 824 Pro](https://www.pingequa.com/products/cardputer-adv-hydra-rf-824?utm_source=github&utm_medium=referral&utm_campaign=cp-hydra-824&utm_content=cardputer-adv-hydra-rf-readme)** | 868 MHz | EU, UK, Germany, France, Netherlands | nRF24L01 | Pro DevBoard |
+| **[Hydra RF 924 Pro](https://www.pingequa.com/products/cardputer-adv-hydra-rf-924?utm_source=github&utm_medium=referral&utm_campaign=cp-hydra-924&utm_content=cardputer-adv-hydra-rf-readme)** | 915 MHz | USA, Canada, Australia, Brazil | nRF24L01 | Pro DevBoard |
 
 **433 MHz** covers the widest range of consumer ISM devices in Asia and Europe (remotes, sensors, automotive key fobs, garage doors).  
 **868 MHz** is the dominant Sub-GHz ISM band in the EU/UK, used in Z-Wave, LoRa, and European smart metering.  
@@ -298,9 +298,9 @@ This hardware is designed for authorized wireless protocol research, security ed
 
 **PINGEQUA Official Store** (recommended — direct from manufacturer, fastest firmware/spec updates)
 
-- [Hydra RF 424 Cap — 433 MHz](https://www.pingequa.com/products/m5stack-cardputer-adv-2-in-1-rf-module?utm_source=github&utm_medium=readme&utm_campaign=hydra-rf)
-- [Hydra RF 824 Pro — 868 MHz](https://www.pingequa.com/products/cardputer-adv-hydra-rf-824-pro-devboard-868mhz-cc1101-2-4g-nrf24-auto-switching-optimized-power-antenna-circuitry-for-enhanced-stability-signal-strength-bruce-firmware-ready?utm_source=github&utm_medium=readme&utm_campaign=hydra-rf)
-- [Hydra RF 924 Pro — 915 MHz](https://www.pingequa.com/products/m5stack-cardputer-adv-hydra-rf-924-pro?utm_source=github&utm_medium=readme&utm_campaign=hydra-rf)
+- [Hydra RF 424 Cap — 433 MHz](https://www.pingequa.com/products/cardputer-adv-hydra-rf-424?utm_source=github&utm_medium=referral&utm_campaign=cp-hydra-424&utm_content=cardputer-adv-hydra-rf-readme)
+- [Hydra RF 824 Pro — 868 MHz](https://www.pingequa.com/products/cardputer-adv-hydra-rf-824?utm_source=github&utm_medium=referral&utm_campaign=cp-hydra-824&utm_content=cardputer-adv-hydra-rf-readme)
+- [Hydra RF 924 Pro — 915 MHz](https://www.pingequa.com/products/cardputer-adv-hydra-rf-924?utm_source=github&utm_medium=referral&utm_campaign=cp-hydra-924&utm_content=cardputer-adv-hydra-rf-readme)
 
 **Amazon** — search **`pingequa cardputer`** to find the Hydra RF series on your regional Amazon site (.com / .co.uk / .de / .co.jp etc.).
 
@@ -314,12 +314,12 @@ This hardware is designed for authorized wireless protocol research, security ed
 
 | Resource | URL |
 |---|---|
-| PINGEQUA Official Store | [pingequa.com](https://www.pingequa.com?utm_source=github&utm_medium=readme&utm_campaign=hydra-rf) |
-| PINGEQUA Wiki | [pingequa.com/pages/wiki](https://www.pingequa.com/pages/wiki?utm_source=github&utm_medium=readme&utm_campaign=hydra-rf) |
-| Official Setup Documentation | [Setup Guide](https://www.pingequa.com/pages/support-m5stack-cardputer-adv-hydra-rf-924-devboard?utm_source=github&utm_medium=readme&utm_campaign=hydra-rf) |
+| PINGEQUA Official Store | [pingequa.com](https://www.pingequa.com/?utm_source=github&utm_medium=referral&utm_campaign=brand&utm_content=cardputer-adv-hydra-rf-readme) |
+| PINGEQUA Wiki | [pingequa.com/pages/wiki](https://www.pingequa.com/pages/wiki?utm_source=github&utm_medium=referral&utm_campaign=hydra-rf&utm_content=cardputer-adv-hydra-rf-readme) |
+| Official Setup Documentation | [Setup Guide](https://www.pingequa.com/pages/support-m5stack-cardputer-adv-hydra-rf-924-devboard?utm_source=github&utm_medium=referral&utm_campaign=hydra-rf&utm_content=cardputer-adv-hydra-rf-readme) |
 | Bruce Firmware (GitHub) | https://github.com/pr3y/Bruce |
 | PINGEQUA YouTube Channel | https://www.youtube.com/@PINGEQUA |
 
 ---
 
-*Community-maintained documentation. For official product support, visit [pingequa.com](https://www.pingequa.com?utm_source=github&utm_medium=readme&utm_campaign=hydra-rf).*
+*Community-maintained documentation. For official product support, visit [pingequa.com](https://www.pingequa.com/?utm_source=github&utm_medium=referral&utm_campaign=brand&utm_content=cardputer-adv-hydra-rf-readme).*
