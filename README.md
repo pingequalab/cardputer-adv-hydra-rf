@@ -262,6 +262,8 @@ The 2.4GHz band is independent from Sub-GHz at both hardware and software levels
 
 > This module is **not compatible** with the original M5Stack Cardputer (non-ADV version), M5StickC, M5StickC Plus, or any other M5Stack device without the 18-Pin expansion header.
 
+> **M5Stack CardputerZero:** the Hydra also works on the Linux-based CardputerZero with Bruce for CardputerZero, after a one-line boot overlay. See the community notes in [docs/setup-cardputerzero.md](docs/setup-cardputerzero.md).
+
 ---
 
 ## Package Contents
