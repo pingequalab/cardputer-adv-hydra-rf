@@ -1,101 +1,85 @@
-# Hydra RF 424 Cap Setup Guide
-## 433 MHz CC1101 + nRF24 for M5Stack Cardputer ADV
+# Hydra RF 424 Setup Guide — 433 MHz (Cardputer ADV)
 
-> **Region:** Asia · Europe · Middle East  
-> **Sub-GHz Frequency:** 433.00 MHz  
-> **Model:** Hydra RF 424 Cap
+> **Model:** PINGEQUA Hydra RF 424 · **Default Sub-GHz Frequency:** `433.92 MHz` (TI CC1101) + `2.4 GHz` (nRF24L01+)  
+> **Host:** M5Stack Cardputer ADV (**14-Pin EXT** only · not compatible with original Cardputer v1.0 / v1.1 · **no LoRa**)  
+> **Regions:** Asia · Europe (secondary ISM) · Middle East · Global 433 MHz ISM
 
-![Hydra RF 424 Cap kit — PCB with CC1101 (433 MHz) and nRF24 (2.4G), 433 MHz antenna, 2.4G antenna, Cap shells, mounting screws](../images/hydra-rf-424-cap-kit.jpg)
+![Hydra RF 424 kit — PCB with CC1101 (433 MHz) and nRF24 (2.4 GHz), 433 MHz antenna, 2.4 GHz antenna, enclosure, mounting screws](../images/hydra-rf-424-cap-kit.jpg)
 
-For full hardware specifications and a model comparison, see the [main README](../README.md).
-
-> 📺 **Video walkthrough:** [Ultimate Cardputer ADV Module: PINGEQUA Hydra RF Auto-Switching Setup Guide (Bruce Pins)](https://www.youtube.com/watch?v=e45JZ9Y7GBI) — same procedure as below; just select **433.00 MHz** in Step 6.
+For full hardware pinouts, Preview vs Official Stable comparison, and AGPL-3.0 SHA-256 verification, see the [main README](../README.md) or the [Official Hydra RF Wiki](https://wiki.pingequa.com/hydra-rf).
 
 ---
 
-## Who Is This For?
+## 3-Step Zero-Config Setup (`1.17-dev · PINGEQUA Preview`)
 
-The **Hydra RF 424 Cap** is the correct variant if you are located in:
+1. **Flash `1.17-dev · PINGEQUA Preview`**: open **[flash.pingequa.com/devices/cardputer-bruce](https://flash.pingequa.com/devices/cardputer-bruce)** in desktop Chrome, Edge, or Firefox 151+. Switch Cardputer ADV side power **OFF**, connect a USB-C data cable, and flash the preselected **`1.17-dev · PINGEQUA Preview`** build (`bruce-preview-20261222`). You can switch back to unmodified `1.17 · Official Stable` in the same dropdown anytime.
+2. **Power OFF, Align Orientation & Tighten Antennas**: keep Cardputer ADV **OFF**. Facing the screen and keyboard, keep the **433 MHz Sub-GHz SMA on the LEFT (screen side)** and the **2.4 GHz SMA on the RIGHT (STAMP S3A side)** with the back QR facing rear. Press the **14-Pin EXT** header flush, tighten both antennas, then power **ON**.
+3. **Open `RF` or `NRF24` Directly**: zero `/brucePins.conf` editing required. Bruce auto-detects Hydra RF in `<20 ms`, locks **`433.92 MHz`** with fast narrowband scanning, and places **`Freq:`** at index 0 of the `RF` menu for 1-tap switching (`315 / 433.92 / 868.35 / 915 MHz`, Fine Step `±0.05 MHz`, Custom Input).
+
+---
+
+<details>
+<summary><strong>Using 1.17 · Official Stable Bruce? Manual <code>/brucePins.conf</code> Fallback (5 Steps + Legacy Video)</strong></summary>
+
+<br>
+
+Unmodified `1.17 · Official Stable` does not auto-detect Hydra RF yet (pending [BruceDevices/firmware#3237](https://github.com/BruceDevices/firmware/pull/3237)):
+
+1. On Cardputer ADV, open **`Files -> WebUI`**, join the Wi-Fi hotspot, and open the displayed IP (`admin` / `bruce`).
+2. Open **`/brucePins.conf`** in **both SD card and LittleFS**.
+3. Save these exact pins to **both** storage locations:
+   ```ini
+   # CC1101 Sub-GHz (433 MHz)
+   CC1101_CS  = 13
+   CC1101_GDO = 5
+
+   # nRF24L01+ 2.4 GHz
+   NRF24_CS   = 6
+   NRF24_CE   = 4
+   ```
+4. **Reboot** Cardputer ADV.
+5. Activate both radios:
+   - **Sub-GHz**: `RF -> Config -> RF Module -> CC1101`, then `RF -> Config -> RF Frequency -> 433.92 MHz`.
+   - **2.4 GHz**: open any `NRF24` tool and select **`SPI Mode`**.
+
+> **Legacy Video Reference:** [PINGEQUA Hydra RF Manual `/brucePins.conf` Setup (YouTube)](https://www.youtube.com/watch?v=e45JZ9Y7GBI) covers the older manual WebUI workflow for Official Stable Bruce. For zero-config setup, automatic `G15 + GDO2` 3-band switching, and no-reboot hot-plug, use `1.17-dev · PINGEQUA Preview` above.
+
+</details>
+
+---
+
+## Who Is Hydra RF 424 For?
 
 - China, Japan, South Korea, Taiwan, Southeast Asia
-- Most of Europe (433 MHz is a secondary ISM band alongside 868 MHz)
-- Middle East, India, most of Africa
+- Europe (433.92 MHz ISM band alongside 868 MHz)
+- Middle East, India, and global 433 MHz ISM regions
 
-The 433 MHz band is one of the most widely used unlicensed ISM frequencies globally, covering a broad range of consumer wireless devices.
-
----
-
-## Common 433 MHz Devices in Your Region
+### Common 433 MHz Sub-GHz ISM Devices (ASK / OOK / FSK)
 
 | Device Type | Examples |
 |---|---|
-| Remote controls | Ceiling fans, lighting, power sockets |
-| Automotive | Car key fobs, TPMS (tire pressure sensors), parking sensors |
-| Security systems | Door/window sensors, PIR motion detectors, alarm remotes |
-| Environmental sensors | Wireless weather stations, temperature/humidity transmitters |
-| Home automation | 433 MHz relay modules, smart plugs, RF switches |
-| Industrial IoT | SCADA sensors, asset trackers |
+| Remote controls | Ceiling fans, lighting, RF power sockets |
+| Automotive & sensors | Key fobs, 433 MHz TPMS, parking sensors |
+| Home security | Door/window sensors, PIR motion sensors, alarm remotes |
+| Weather & environment | Wireless weather stations, temperature/humidity transmitters |
+| Home automation | 433 MHz relay modules, RF switches, gate remotes |
 
 ---
 
-## brucepins.conf — Pin Configuration
+## 433 MHz Troubleshooting Tips
 
-```ini
-# CC1101 — Sub-GHz (433 MHz)
-CC1101_CS  = 13
-CC1101_GDO = 5
-
-# NRF24L01 — 2.4GHz
-NRF24_CS   = 6
-NRF24_CE   = 4
-```
-
-Access WebUI: **Files → WebUI** on your Cardputer ADV, then connect to the broadcasted Wi-Fi hotspot.
-
-> Edit `brucepins.conf` in **both SD card and LittleFS**. Save and reboot.
-
----
-
-## Frequency Selection in Bruce Firmware
-
-```
-RF → Config → RF Module → CC1101
-RF → Frequency → 433.00 MHz
-```
-
-> For fine-tuned scanning, Bruce also allows manual frequency entry. Common 433 MHz sub-frequencies include 433.42 MHz and 434.77 MHz used by some European device manufacturers.
-
----
-
-## Setup Steps (Quick Reference)
-
-1. Install module on Cardputer ADV 18-Pin header, attach antennas
-2. Flash latest [Bruce firmware](https://github.com/pr3y/Bruce)
-3. Enter `brucepins.conf` values via WebUI (both SD + LittleFS)
-4. Reboot device
-5. Navigate to RF → Config → RF Module → CC1101
-6. Set frequency to **433.00 MHz**
-
-Full step-by-step instructions: [README.md Setup Guide](../README.md#setup-guide)
+- **Not detected?** Confirm you flashed `1.17-dev · PINGEQUA Preview` (or saved `/brucePins.conf` in **both** SD card and LittleFS), reseat the 14-pin EXT header and microSD card with power OFF, or run the [Hydra RF Browser Diagnostic](https://flash.pingequa.com/troubleshooting/hydra-rf-not-found).
+- **Known 433 MHz device not showing up?** Not every device transmits on exactly `433.92 MHz` — use index-0 `Freq:` -> `Fine Step` (`±0.05 MHz`) or check nearby channels such as `433.42 MHz`, `434.00 MHz`, and `434.77 MHz`.
+- Full troubleshooting table: [main README](../README.md#quick-troubleshooting) · [Hydra RF Wiki](https://wiki.pingequa.com/hydra-rf).
 
 ---
 
 ## Legal Notice
 
-This module is intended for authorized research, education, and lawful testing only. It does not carry any regional radio certification. Before transmitting on any frequency, verify that your use is permitted under the radio regulations in your country. The user is solely responsible for regulatory compliance. Passive reception (listening only) carries different requirements than active transmission — check your local rules before operating.
+For educational purposes, authorized wireless protocol research, and lawful testing only. This module does not carry regional radio certification; verify permitted frequencies and transmit regulations in your jurisdiction before transmitting.
 
----
+## Where to Buy
 
-## Troubleshooting
-
-See [README.md Troubleshooting](../README.md#troubleshooting) for the complete table.
-
-**433 MHz specific:** If you cannot detect signals from a known device, try scanning nearby frequencies (433.42, 434.00, 434.77 MHz) — not all 433 MHz devices use exactly 433.00 MHz.
-
----
-
-## Buy
-
-**Official store:** [Hydra RF 424 Cap — PINGEQUA Store](https://www.pingequa.com/products/m5stack-cardputer-adv-2-in-1-rf-module)
-
-**Amazon / AliExpress:** search **`pingequa cardputer`** on your regional Amazon or on AliExpress.
+- **Official Store**: [Hydra RF 424 (433 MHz) — PINGEQUA Store](https://www.pingequa.com/products/cardputer-adv-hydra-rf-424)
+- **All Cardputer Modules**: [www.pingequa.com/collections/for-cardputer](https://www.pingequa.com/collections/for-cardputer)
+- **Amazon / AliExpress**: search **`pingequa cardputer`**.
