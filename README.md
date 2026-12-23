@@ -88,6 +88,8 @@ Prefer **[Evil-M5Project v2.0.0](https://github.com/7h30th3r0n3/Evil-M5Project)*
    ```
 4. **Dual-Device 5 GHz Wireless Rig**: keep Hydra RF in the 14-pin slot for Sub-GHz & 2.4 GHz while powering a standalone **Scout Cap v1.0** or **Scout Lite** over USB-C as an ESP-NOW 5 GHz slave node.
 
+> **M5Stack CardputerZero:** the Hydra also works on the Linux-based CardputerZero with Bruce for CardputerZero, after a one-line boot overlay. See the community notes in [docs/setup-cardputerzero.md](docs/setup-cardputerzero.md).
+
 ---
 
 <details>
