@@ -80,6 +80,6 @@ For educational purposes, authorized wireless protocol research, and lawful test
 
 ## Where to Buy
 
-- **Official Store**: [Hydra RF 424 (433 MHz) — PINGEQUA Store](https://www.pingequa.com/products/cardputer-adv-hydra-rf-424)
-- **All Cardputer Modules**: [www.pingequa.com/collections/for-cardputer](https://www.pingequa.com/collections/for-cardputer)
+- **Official Store**: [Hydra RF 424 (433 MHz) — PINGEQUA Store](https://www.pingequa.com/products/cardputer-adv-hydra-rf-424?utm_source=github&utm_medium=referral&utm_campaign=cp-hydra-424&utm_content=cardputer-adv-hydra-rf-setup-433mhz)
+- **All Cardputer Modules**: [www.pingequa.com/collections/for-cardputer](https://www.pingequa.com/collections/for-cardputer?utm_source=github&utm_medium=referral&utm_campaign=hydra-rf&utm_content=cardputer-adv-hydra-rf-setup-433mhz)
 - **Amazon / AliExpress**: search **`pingequa cardputer`**.

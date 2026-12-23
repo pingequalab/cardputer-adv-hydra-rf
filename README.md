@@ -64,9 +64,9 @@ All three variants share the same 14-pin EXT pinout and onboard 3-path RF switch
 
 | Model | Tuned Sub-GHz Band | Primary Regions | 2.4 GHz Radio | Regional Guide | Official Store |
 |---|---|---|---|---|---|
-| **Hydra RF 424** | **433.92 MHz** | Asia, EU, Middle East, Global ISM | nRF24L01+ | [433 MHz Guide](docs/setup-433mhz.md) | [Hydra RF 424](https://www.pingequa.com/products/cardputer-adv-hydra-rf-424) |
-| **Hydra RF 824** | **868.35 MHz** | EU, UK, Scandinavia, Switzerland | nRF24L01+ | [868 MHz Guide](docs/setup-868mhz.md) | [Hydra RF 824](https://www.pingequa.com/products/cardputer-adv-hydra-rf-824) |
-| **Hydra RF 924** | **915.00 MHz** | USA, Canada, Australia, Latin America | nRF24L01+ | [915 MHz Guide](docs/setup-915mhz.md) | [Hydra RF 924](https://www.pingequa.com/products/cardputer-adv-hydra-rf-924) |
+| **Hydra RF 424** | **433.92 MHz** | Asia, EU, Middle East, Global ISM | nRF24L01+ | [433 MHz Guide](docs/setup-433mhz.md) | [Hydra RF 424](https://www.pingequa.com/products/cardputer-adv-hydra-rf-424?utm_source=github&utm_medium=referral&utm_campaign=cp-hydra-424&utm_content=cardputer-adv-hydra-rf-readme) |
+| **Hydra RF 824** | **868.35 MHz** | EU, UK, Scandinavia, Switzerland | nRF24L01+ | [868 MHz Guide](docs/setup-868mhz.md) | [Hydra RF 824](https://www.pingequa.com/products/cardputer-adv-hydra-rf-824?utm_source=github&utm_medium=referral&utm_campaign=cp-hydra-824&utm_content=cardputer-adv-hydra-rf-readme) |
+| **Hydra RF 924** | **915.00 MHz** | USA, Canada, Australia, Latin America | nRF24L01+ | [915 MHz Guide](docs/setup-915mhz.md) | [Hydra RF 924](https://www.pingequa.com/products/cardputer-adv-hydra-rf-924?utm_source=github&utm_medium=referral&utm_campaign=cp-hydra-924&utm_content=cardputer-adv-hydra-rf-readme) |
 
 | Hydra RF 424 (433 MHz) Kit | Hydra RF 924 (915 MHz) Kit |
 |---|---|
@@ -192,10 +192,10 @@ This hardware is designed for educational purposes, authorized wireless protocol
 - **1-Click Web Flasher**: [flash.pingequa.com/devices/cardputer-bruce](https://flash.pingequa.com/devices/cardputer-bruce)
 - **Browser RF Diagnostic**: [flash.pingequa.com/troubleshooting/hydra-rf-not-found](https://flash.pingequa.com/troubleshooting/hydra-rf-not-found)
 - **PINGEQUA Official Store**:
-  - [Hydra RF 424 (433 MHz)](https://www.pingequa.com/products/cardputer-adv-hydra-rf-424)
-  - [Hydra RF 824 (868 MHz)](https://www.pingequa.com/products/cardputer-adv-hydra-rf-824)
-  - [Hydra RF 924 (915 MHz)](https://www.pingequa.com/products/cardputer-adv-hydra-rf-924)
-  - [All Cardputer Modules](https://www.pingequa.com/collections/for-cardputer)
+  - [Hydra RF 424 (433 MHz)](https://www.pingequa.com/products/cardputer-adv-hydra-rf-424?utm_source=github&utm_medium=referral&utm_campaign=cp-hydra-424&utm_content=cardputer-adv-hydra-rf-readme)
+  - [Hydra RF 824 (868 MHz)](https://www.pingequa.com/products/cardputer-adv-hydra-rf-824?utm_source=github&utm_medium=referral&utm_campaign=cp-hydra-824&utm_content=cardputer-adv-hydra-rf-readme)
+  - [Hydra RF 924 (915 MHz)](https://www.pingequa.com/products/cardputer-adv-hydra-rf-924?utm_source=github&utm_medium=referral&utm_campaign=cp-hydra-924&utm_content=cardputer-adv-hydra-rf-readme)
+  - [All Cardputer Modules](https://www.pingequa.com/collections/for-cardputer?utm_source=github&utm_medium=referral&utm_campaign=hydra-rf&utm_content=cardputer-adv-hydra-rf-readme)
 - **Amazon / AliExpress**: search **`pingequa cardputer`** and verify the variant matches your regional ISM band (433 / 868 / 915 MHz).
 - **Upstream Bruce Firmware**: [github.com/BruceDevices/firmware](https://github.com/BruceDevices/firmware)
 - **PINGEQUA YouTube Channel**: [youtube.com/@PINGEQUA](https://www.youtube.com/@PINGEQUA)
